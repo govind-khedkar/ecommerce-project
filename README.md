@@ -1,71 +1,113 @@
-# E-Commerce Project
+# E-Commerce Web Application
 
-## Application Screenshots
+A full-stack e-commerce web application built with Angular, Node.js, Express, and SQLite. The application provides a shopping experience with user authentication, product browsing, cart management, order handling, and administrative functionality.
+
+## Screenshots
 
 ### Home Page
-![Home Page](./screenshots/homePage.png)
+![Home Page](Screenshots/homePage.png)
 
-### Products Page
-![Products Page](./screenshots/porductPage.png)
+### Product Page
+![Product Page](Screenshots/porductPage.png)
 
 ### Cart Page
-![Cart Page](./screenshots/cartPage.png)
+![Cart Page](Screenshots/cartPage.png)
 
 ### Login Page
-![Login Page](./screenshots/loginPage.png)
+![Login Page](Screenshots/loginPage.png)
 
----
+## Features
 
-## How to Run (Production - Single Server)
+- User registration and login.
+- JWT-based authentication.
+- Product browsing and product details.
+- Shopping cart management.
+- User profile and password management.
+- Order placement and order history.
+- Admin functionality for managing products, users, and orders.
 
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | Angular 19, TypeScript |
+| Backend | Node.js, Express 5 |
+| Database | SQLite |
+| ORM | TypeORM |
+| Authentication | JWT, bcrypt, cookies |
+| API | REST APIs |
+| Other Tools | Git, GitHub, npm |
+
+## Project Structure
+
+```text
+ecommerce-project/
+├── Screenshots/
+├── ecommerce-backend/
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── entity/
+│   │   ├── middleware/
+│   │   └── routes/
+│   ├── ProductImages/
+│   ├── public/
+│   └── package.json
+│
+├── ecommerce-frontend/
+│   ├── public/
+│   ├── src/
+│   │   └── app/
+│   │       ├── components/
+│   │       ├── guards/
+│   │       ├── interceptors/
+│   │       ├── pages/
+│   │       └── services/
+│   └── package.json
+│
+└── .gitignore
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Angular CLI
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/govind-khedkar/ecommerce-project.git
+cd ecommerce-project
+```
+
+### 2. Start the backend
+
+```bash
 cd ecommerce-backend
 npm install
-npm start
+npm run dev
+```
 
-Open http://localhost:3000
+### 3. Start the frontend
 
----
+Open another terminal:
 
-## How to Run (Development - Two Servers)
-
-### Backend
-cd ecommerce-backend
-npm install
-npm start
-
-### Frontend
+```bash
 cd ecommerce-frontend
 npm install
-ng serve
+npm start
+```
 
-Open http://localhost:4200
+Open the local URL displayed by Angular CLI in your browser.
 
----
+## Purpose
 
-## Test Credentials
+This project was developed to gain practical experience in full-stack web development, including frontend development, backend API implementation, authentication, database operations, and integration between frontend and backend components.
 
-### Admin
-Email: admin@test.com
-Password: 123456
+## Author
 
-### Customer Accounts
-All customers have password: 123456
+**Govind Khedkar**
 
-| ID | Name   | Email           | Status |
-|----|--------|--------|--------|
-| 1  | Govind | govind@test.com | Active |
-| 2  | Rahul  | rahul@test.com  | Active |
-| 3  | Amit   | amit@test.com   | Active |
-| 4  | Sneha  | sneha@test.com  | Active |
-| 5  | Priya  | priya@test.com  | Locked |
-
-> Note: Priya's account is locked by default to demonstrate the account locking feature.
-
----
-
-## Notes
-
-- Database file is included. Admin and customer users are already seeded.
-- Angular build is already copied to ecommerce-backend/public/
-- For production just run backend and open http://localhost:3000
-- No database setup required. SQLite file is included.
+- GitHub: https://github.com/govind-khedkar
+- LinkedIn: https://www.linkedin.com/in/govind-khedkar
