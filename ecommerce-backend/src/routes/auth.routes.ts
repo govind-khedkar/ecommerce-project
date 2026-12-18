@@ -11,3 +11,4 @@ authRouter.post("/verify-password", verifyCode);
 authRouter.post("/reset-password", resetPassword);
 authRouter.post("/logout",authMiddleware, logout);
 export default authRouter;
+
